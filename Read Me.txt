@@ -1,0 +1,1 @@
+Read MeThe following python code creates a study program for a customized student, it comes with 4 built in test options that give test outputs.The results can be exported into an .ics file type and saved into a calendar program.It takes about 30 seconds to open the table in a web browser where all the input data can be changed and a new schedule is created.
